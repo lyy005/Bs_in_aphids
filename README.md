@@ -243,7 +243,7 @@ busco -i genome.fa -o genome_hemiptera -m genome -l hemiptera_odb10 -c 10 -f
 
 ### 2.6 - Gene annotation
 To annotate genes, we followed the annotation pipeline of BRAKER version 3.0.8. 
-We first soft-masked the genome using tantan version 51. Then we aligned RNA-seq data to the genome using HISAT2 version 2.2.1. The RNA-seq data were filtered the same way as [1.1](#11---quality-control). Then we used BRAKER to annotate the genome based on both RNA-seq evidence and protein evidence of related aphid species (proteins_NCBI_GCF_aphids_v20210211_noStopCodon.fasta file in the step2 folder).
+We first soft-masked the genome using tantan version 51. Then we aligned RNA-seq data to the genome using HISAT2 version 2.2.1. The RNA-seq data were filtered the same way as [1.1](#11---quality-control). Then we used BRAKER to annotate the genome based on both RNA-seq evidence and protein evidence from related aphid species (proteins_NCBI_GCF_aphids_v20210211_noStopCodon.fasta file is available here: https://doi.org/10.5281/zenodo.24554681).
 ```
 tantan genome.fa -f 0 > genome.masked.fa
 
