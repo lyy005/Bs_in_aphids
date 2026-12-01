@@ -59,7 +59,7 @@ We first removed low-quality bases and sequencing adapters using Trimmomatic. Th
 ```
 java -jar ~/bin/Trimmomatic-0.39/trimmomatic-0.39.jar PE -phred33 combined.1.fq.gz combined.2.fq.gz \
           pe.1.fq.gz se.1.fq.gz pe.2.fq.gz se.2.fq.gz \
-          ILLUMINACLIP:./step_1/combined_MGI.fa:2:30:10:8:TRUE \
+          ILLUMINACLIP:./step1/combined_MGI.fa:2:30:10:8:TRUE \
           LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36 -threads 10
 ```
 
